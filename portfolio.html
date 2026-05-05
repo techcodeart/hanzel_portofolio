@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Hanzel Wilbert</title>
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="site-navbar">
+    <a class="brand" href="index.html">Hanzel.</a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="portfolio.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+    </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="portfolio.html" class="active">Projects</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+    <p class="page-header-label">// Case Studies</p>
+    <h1>IT Support Projects</h1>
+</header>
+
+<!-- PORTFOLIO GRID -->
+<div class="portfolio-container">
+    <div class="card">
+        <div class="card-img-wrap">
+            <img src="projects/Enterprise.png" alt="Network Setup">
+        </div>
+        <div class="card-body">
+            <span class="card-tag">Networking</span>
+            <h3>Enterprise Network Infrastructure Setup</h3>
+            <p>Planned and deployed a full LAN/WAN topology for 80+ workstations, including switch configuration, VLAN segmentation, and firewall rules.</p>
+            <button onclick="showDetails(this)">View Details →</button>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-img-wrap">
+            <img src="projects/IT Ticketing.png" alt="Helpdesk">
+        </div>
+        <div class="card-body">
+            <span class="card-tag">Helpdesk</span>
+            <h3>IT Helpdesk Ticketing System</h3>
+            <p>Built and managed a helpdesk workflow using Freshdesk — reduced average ticket resolution time by 40% through SLA enforcement and knowledge base creation.</p>
+            <button onclick="showDetails(this)">View Details →</button>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-img-wrap">
+            <img src="projects/Server Admin.png" alt="Server">
+        </div>
+        <div class="card-body">
+            <span class="card-tag">Server Admin</span>
+            <h3>Windows Server 2022 Active Directory</h3>
+            <p>Deployed and managed AD DS, Group Policy Objects, and DHCP/DNS services for a 50-user domain environment with role-based access control.</p>
+            <button onclick="showDetails(this)">View Details →</button>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-img-wrap">
+            <img src="projects/Cybersecurity.png" alt="Security">
+        </div>
+        <div class="card-body">
+            <span class="card-tag">Cybersecurity</span>
+            <h3>Endpoint Security & Antivirus Deployment</h3>
+            <p>Rolled out centralized endpoint protection across 60 devices, implemented patch management schedules, and conducted security awareness training.</p>
+            <button onclick="showDetails(this)">View Details →</button>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-img-wrap">
+            <img src="projects/Backup.png" alt="Backup">
+        </div>
+        <div class="card-body">
+            <span class="card-tag">Backup & Recovery</span>
+            <h3>Automated Backup & Disaster Recovery Plan</h3>
+            <p>Designed a 3-2-1 backup strategy with automated scripts and tested recovery procedures achieving RTO under 2 hours for critical systems.</p>
+            <button onclick="showDetails(this)">View Details →</button>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-img-wrap">
+            <img src="projects/zabbix.png" alt="Monitoring">
+        </div>
+        <div class="card-body">
+            <span class="card-tag">Monitoring</span>
+            <h3>Network Monitoring Dashboard (Zabbix)</h3>
+            <p>Configured real-time infrastructure monitoring with alerts for CPU, RAM, bandwidth usage, and uptime — enabling proactive incident response before user impact.</p>
+            <button onclick="showDetails(this)">View Details →</button>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL -->
+<div id="myModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+    </div>
+</div>
+
+<script>
+function toggleMenu() {
+    const nav = document.getElementById('mobileNav');
+    const icon = document.getElementById('menuBtn').querySelector('i');
+    nav.classList.toggle('open');
+    icon.className = nav.classList.contains('open') ? 'fas fa-times' : 'fas fa-bars';
+}
+</script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="portfolio.js"></script>
+</body>
+</html>
